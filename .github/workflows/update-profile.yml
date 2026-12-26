@@ -1,0 +1,30 @@
+name: Update profile
+
+on:
+  schedule:
+    - cron: "30 1 * * *" # 7:00 AM in India
+  push:
+    branches: [main]
+    paths: [WORKLOG.md, scripts/update_profile.py]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-profile
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/update_profile.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the profile changed
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update latest work" README.md
+          git push
