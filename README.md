@@ -44,6 +44,10 @@ A browser interface that strips out recommendations, ads and extra UI, leaving j
 - **Apr 2026:** Finished [VLSI Design](https://ude.my/UC-da4e853f-c043-4c7c-b965-026650f4d516) on Udemy.
 - **Apr 2026:** Finished [AutoCAD for Electrical and Electronics](https://ude.my/UC-6af29d50-af84-446a-afa1-2d2c152e99a2) on Udemy.
 - **Dec 2025:** Finished the [Complete Python Bootcamp](https://www.codewithharry.com/certificate/CWH-COMPLETE-PYTHON-BOOTCAMP-LEARN-PYTHON-FROM-SCRATCH-8VVGDCMU) from CodeWithHarry.
+
+**Recently pushed on GitHub**
+
+- [iamrajthakur.github.io](https://github.com/iamrajthakur/iamrajthakur.github.io): Home page and privacy policy for the Science Uploader app (HTML, 27 Dec 2026)
 <!-- latest:end -->
 
 <h3><img src="assets/heading-skills.svg" alt="Skills" width="100%" /></h3>
